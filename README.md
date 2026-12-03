@@ -6,7 +6,7 @@
 
 Universe Bot is a desktop app for Mac and Linux that turns AI agents into contacts in a chat app. Tell the coordinator what you need and it hands the work to teammates. They message each other and report back, you see every step, and you can jump in at any time.
 
-It runs on the Claude, ChatGPT or Gemini account you already signed in to, or on an API key of your own. Everything runs on your computer.
+It runs on the Claude or ChatGPT account you already signed in to, or on an API key of your own (for example Gemini from Google AI Studio, or OpenRouter). Everything runs on your computer.
 
 > **Free during the public beta — testers wanted.** Model costs depend on the services you use (your subscription quota or your API bill). See [Feedback](#feedback) for how to report problems.
 
@@ -15,7 +15,7 @@ It runs on the Claude, ChatGPT or Gemini account you already signed in to, or on
 ## What it does
 
 - **Every agent is its own person.** Name, avatar, personality, rules and memory are set per agent.
-- **Every agent picks its own model.** Send small chores to a cheap model and hard problems to a strong one. Mix Claude, ChatGPT (Codex) and Gemini subscriptions with OpenAI-compatible API keys (for example OpenRouter).
+- **Every agent picks its own model.** Send small chores to a cheap model and hard problems to a strong one. Mix Claude and ChatGPT (Codex) subscriptions with OpenAI-compatible API keys (for example OpenRouter or Google AI Studio).
 - **Delegating is just messaging.** The coordinator messages work to teammates instead of waiting on them. Several teammates can work at once.
 - **See the usage, clear the session.** Each agent has its own usage panel. When a chat gets long or expensive, press Clear session; memory, personality and rules stay put.
 - **Routines.** Hand out work automatically every day, week or month. A missed run catches up when your computer is back on.
@@ -32,7 +32,7 @@ It runs on the Claude, ChatGPT or Gemini account you already signed in to, or on
 
 ## Download
 
-Current version **0.4.0**.
+Current version **1.1.0** (same version number as the iPhone/iPad app).
 
 | Platform | File |
 |---|---|
@@ -40,7 +40,7 @@ Current version **0.4.0**.
 | Mac, Intel (notarized) | [UniverseBot-x64.dmg](https://download.universebot.si/latest/UniverseBot-x64.dmg) |
 | Linux x64 (AppImage) | [UniverseBot-x86_64.AppImage](https://download.universebot.si/latest/UniverseBot-x86_64.AppImage) |
 
-Requirements: macOS 13 or later, or Linux x64 with a desktop environment. You need at least one of: Claude Code, Codex CLI or Gemini CLI signed in to your own account, or an API key of your own. The app's start screen checks what is missing and gives you the install commands. Full steps: [installation guide](https://universebot.si/en/docs/install/).
+Requirements: macOS 13 or later, or Linux x64 with a desktop environment. You need at least one of: Claude Code or Codex CLI signed in to your own account, or an API key of your own. The app's start screen checks what is missing; Claude Code and Codex can be installed right from the app with the "Install" button. Full steps: [installation guide](https://universebot.si/en/docs/install/).
 
 ## Feedback
 
