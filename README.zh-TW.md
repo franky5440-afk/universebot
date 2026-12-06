@@ -15,7 +15,7 @@ Universe Bot 是 Mac 和 Linux 的桌面 app，把 AI agent 做成通訊軟體�
 ## 能做什麼
 
 - **每個 agent 都是獨立的人**：名字、頭像、人格、規則、記憶各自設定。
-- **每個 agent 自己選模型**：雜事交給便宜的模型，難的交給強的。Claude、ChatGPT（Codex）的訂閱、用 Google 帳號登入的 Antigravity CLI，以及相容 OpenAI 格式的 API key（例如 OpenRouter、Google AI Studio）都能混用。
+- **每個 agent 自己選模型**：雜事交給便宜的模型，難的交給強的。Claude、ChatGPT（Codex）的訂閱、用 Google 帳號登入的 Antigravity CLI、可接多家模型的 OpenCode，以及相容 OpenAI 格式的 API key（例如 OpenRouter、Google AI Studio）都能混用。
 - **委派像傳訊息**：總管把工作傳訊息給隊員，不用乾等，好幾個隊員可以同時做。
 - **看得到用量、可以清 session**：每個 agent 有自己的用量面板；對話太長太貴就按「清除 session」，記憶、人格、規則都還在。
 - **例行任務**：每天、每週、每月自動派工；電腦關機錯過的那一次，開機後會補跑。
@@ -32,7 +32,7 @@ Universe Bot 是 Mac 和 Linux 的桌面 app，把 AI agent 做成通訊軟體�
 
 ## 下載
 
-目前版本 **1.2.0**（跟 iPhone／iPad 手機 app 同一個版號）。
+目前版本 **1.3.0**（跟 iPhone／iPad 手機 app 同一個版號）。
 
 | 平台 | 檔案 |
 |---|---|
@@ -40,7 +40,7 @@ Universe Bot 是 Mac 和 Linux 的桌面 app，把 AI agent 做成通訊軟體�
 | Mac，Intel（已經 Apple 公證） | [UniverseBot-x64.dmg](https://download.universebot.si/latest/UniverseBot-x64.dmg) |
 | Linux x64（AppImage） | [UniverseBot-x86_64.AppImage](https://download.universebot.si/latest/UniverseBot-x86_64.AppImage) |
 
-需求：macOS 13 以上，或有桌面環境的 Linux x64。另外至少要有一樣：用你自己帳號登入的 Claude Code、Codex CLI 或 Antigravity CLI，或你自己申請的 API key。第一次開 app 時，開始畫面會檢查缺什麼；Claude Code 和 Codex 可以直接在 app 裡按「安裝」。完整步驟見[安裝說明](https://universebot.si/zh-tw/docs/install/)。
+需求：macOS 13 以上，或有桌面環境的 Linux x64。另外至少要有一樣：用你自己帳號登入的 Claude Code、Codex CLI、Antigravity CLI 或 OpenCode，或你自己申請的 API key。第一次開 app 時，開始畫面會檢查缺什麼；Claude Code 和 Codex 可以直接在 app 裡按「安裝」。完整步驟見[安裝說明](https://universebot.si/zh-tw/docs/install/)。
 
 ## 意見回饋
 
