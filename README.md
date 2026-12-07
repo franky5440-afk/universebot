@@ -15,11 +15,11 @@ It runs on the Claude or ChatGPT account you already signed in to, or on an API 
 ## What it does
 
 - **Every agent is its own person.** Name, avatar, personality, rules and memory are set per agent.
-- **Every agent picks its own model.** Send small chores to a cheap model and hard problems to a strong one. Mix Claude and ChatGPT (Codex) subscriptions, Google accounts through Antigravity CLI, many model providers through OpenCode, and OpenAI-compatible API keys (for example OpenRouter or Google AI Studio).
+- **Every agent picks its own model.** Send small chores to a cheap model and hard problems to a strong one. Mix Claude and ChatGPT (Codex) subscriptions, Google accounts through Antigravity CLI, many model providers through OpenCode, OpenAI-compatible API keys (for example OpenRouter or Google AI Studio), and local models on your own computer (Ollama, LM Studio, llama.cpp; experimental).
 - **Delegating is just messaging.** The coordinator messages work to teammates instead of waiting on them. Several teammates can work at once.
 - **See the usage, clear the session.** Each agent has its own usage panel. When a chat gets long or expensive, press Clear session; memory, personality and rules stay put.
 - **Routines.** Hand out work automatically every day, week or month. A missed run catches up when your computer is back on.
-- **Browses for you, hands over when stuck.** An agent can open its own browser. When a sign-in or verification step needs a human, it asks you to take over.
+- **Browses for you, hands over when stuck.** An agent can open its own browser. When a sign-in or verification step needs a human, it asks you to take over, on the desktop or from the iPhone/iPad app.
 - **Talk to the coordinator from your phone** over Telegram or iMessage. It is the same conversation you see on the desktop.
 - **iPhone and iPad phone app** ([on the App Store](https://apps.apple.com/app/id6820985488)): follow all your agents and talk to the coordinator while you're away, with messages encrypted end to end.
 - **Coordinator email.** Give the coordinator its own mailbox and send it tasks by email. Anything it sends to someone other than you waits for your confirmation.
@@ -32,7 +32,7 @@ It runs on the Claude or ChatGPT account you already signed in to, or on an API 
 
 ## Download
 
-Current version **1.3.0** (same version number as the iPhone/iPad app).
+Current version **1.4.0** (same version number as the iPhone/iPad app).
 
 | Platform | File |
 |---|---|

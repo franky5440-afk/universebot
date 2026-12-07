@@ -15,11 +15,11 @@ Universe Bot 是 Mac 和 Linux 的桌面 app，把 AI agent 做成通訊軟體�
 ## 能做什麼
 
 - **每個 agent 都是獨立的人**：名字、頭像、人格、規則、記憶各自設定。
-- **每個 agent 自己選模型**：雜事交給便宜的模型，難的交給強的。Claude、ChatGPT（Codex）的訂閱、用 Google 帳號登入的 Antigravity CLI、可接多家模型的 OpenCode，以及相容 OpenAI 格式的 API key（例如 OpenRouter、Google AI Studio）都能混用。
+- **每個 agent 自己選模型**：雜事交給便宜的模型，難的交給強的。Claude、ChatGPT（Codex）的訂閱、用 Google 帳號登入的 Antigravity CLI、可接多家模型的 OpenCode、相容 OpenAI 格式的 API key（例如 OpenRouter、Google AI Studio），以及跑在自己電腦上的本機模型（Ollama、LM Studio、llama.cpp；實驗性）都能混用。
 - **委派像傳訊息**：總管把工作傳訊息給隊員，不用乾等，好幾個隊員可以同時做。
 - **看得到用量、可以清 session**：每個 agent 有自己的用量面板；對話太長太貴就按「清除 session」，記憶、人格、規則都還在。
 - **例行任務**：每天、每週、每月自動派工；電腦關機錯過的那一次，開機後會補跑。
-- **會自己開瀏覽器，卡住就交給你**：遇到登入或驗證需要真人，會請你接手，你弄完它再繼續。
+- **會自己開瀏覽器，卡住就交給你**：遇到登入或驗證需要真人，會請你接手（在電腦上或用 iPhone／iPad app 都行），你弄完它再繼續。
 - **用手機跟總管對話**：透過 Telegram 或 iMessage，跟桌面上是同一段對話。
 - **iPhone／iPad 手機 app**（[App Store 下載](https://apps.apple.com/app/id6820985488)）：在外面也能看所有 agent、跟總管對話，訊息全程加密。
 - **總管信箱**：給總管一個專用信箱，用 email 交辦工作；寄給你以外的人一律先等你確認。
@@ -32,7 +32,7 @@ Universe Bot 是 Mac 和 Linux 的桌面 app，把 AI agent 做成通訊軟體�
 
 ## 下載
 
-目前版本 **1.3.0**（跟 iPhone／iPad 手機 app 同一個版號）。
+目前版本 **1.4.0**（跟 iPhone／iPad 手機 app 同一個版號）。
 
 | 平台 | 檔案 |
 |---|---|
