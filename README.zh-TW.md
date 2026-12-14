@@ -23,7 +23,8 @@ Universe Bot 是 Mac 和 Linux 的桌面 app，把 AI agent 做成通訊軟體�
 - **用手機跟總管對話**：透過 Telegram 或 iMessage，跟桌面上是同一段對話。
 - **iPhone／iPad 手機 app**（[App Store 下載](https://apps.apple.com/app/id6820985488)）：在外面也能看所有 agent、跟總管對話，訊息全程加密。
 - **總管信箱**：給總管一個專用信箱，用 email 交辦工作；寄給你以外的人一律先等你確認。
-- **權限由你決定**：每個 agent 四種權限等級，從只能對話到能讀寫工作資料夾；上網搜尋只有你在畫面上能打開；外部 MCP 工具第一次使用要先經過你核准。
+- **連結器**：一鍵把 agent 連上 Notion、GitHub、Linear、Zapier、Beeper 等服務；每個連結器開放哪些工具、哪些 agent 能用都由你勾選，登入授權只加密存在你的電腦。
+- **權限由你決定**：每個 agent 四種權限等級，從只能對話到能讀寫工作資料夾；上網搜尋只有你在畫面上能打開；連結器的工具第一次使用要先經過你核准。
 
 | | |
 |---|---|
@@ -32,7 +33,7 @@ Universe Bot 是 Mac 和 Linux 的桌面 app，把 AI agent 做成通訊軟體�
 
 ## 下載
 
-目前版本 **1.4.0**（跟 iPhone／iPad 手機 app 同一個版號）。
+目前版本 **1.5.0**（跟 iPhone／iPad 手機 app 同一個版號）。
 
 | 平台 | 檔案 |
 |---|---|

@@ -23,7 +23,8 @@ It runs on the Claude or ChatGPT account you already signed in to, or on an API 
 - **Talk to the coordinator from your phone** over Telegram or iMessage. It is the same conversation you see on the desktop.
 - **iPhone and iPad phone app** ([on the App Store](https://apps.apple.com/app/id6820985488)): follow all your agents and talk to the coordinator while you're away, with messages encrypted end to end.
 - **Coordinator email.** Give the coordinator its own mailbox and send it tasks by email. Anything it sends to someone other than you waits for your confirmation.
-- **You decide the permissions.** Four permission levels per agent, from chat only to reading and writing the work folder. Web search can only be turned on by you, on screen. External MCP tools ask for your approval the first time they are used.
+- **Connectors.** Connect agents to services such as Notion, GitHub, Linear, Zapier or Beeper with one click; you choose which tools each connector exposes and which agents may use it. Sign-ins stay encrypted on your computer.
+- **You decide the permissions.** Four permission levels per agent, from chat only to reading and writing the work folder. Web search can only be turned on by you, on screen. Connector tools ask for your approval the first time they are used.
 
 | | |
 |---|---|
@@ -32,7 +33,7 @@ It runs on the Claude or ChatGPT account you already signed in to, or on an API 
 
 ## Download
 
-Current version **1.4.0** (same version number as the iPhone/iPad app).
+Current version **1.5.0** (same version number as the iPhone/iPad app).
 
 | Platform | File |
 |---|---|
